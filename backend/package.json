@@ -1,0 +1,7 @@
+{
+  "name": "megamart-backend",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
